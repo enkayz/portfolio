@@ -9,6 +9,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://portfolio.system8.com.au/">
   <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="/images/dylan-portfolio-background.png" fetchpriority="high" media="screen">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Dylan Boekelman — Systems Engineer, Educator &amp; Consultant">
   <meta property="og:description" content="Résumé, selected work, consulting and technical training in Perth, Western Australia.">
@@ -34,6 +35,7 @@
   <script type="module" src="/src/portfolio.js"></script>
 </head>
 <body>
+  <div class="page-background" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-head wrap">
     <a class="wordmark" href="/">Dylan Boekelman<span aria-hidden="true">.</span></a>
@@ -45,9 +47,7 @@
   </header>
   <main id="main" class="wrap">
     <section class="intro" aria-labelledby="name">
-      <div class="intro-hero">
-        <img class="intro-portrait" src="/images/dylan-portfolio-background.png" width="1672" height="941" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
-        <div class="intro-copy">
+      <div class="intro-copy">
         <p class="eyebrow"><span class="locator" aria-hidden="true"></span> Perth, Western Australia</p>
         <h1 id="name">Dylan <br>Boekelman<span aria-hidden="true">.</span></h1>
         <p class="headline">Systems engineer, educator &amp; consultant.</p>
@@ -55,7 +55,6 @@
         <div class="actions">
           <a class="button primary" href="mailto:dylan@system8.com.au?subject=Consulting%20enquiry">Hire me for consulting <span class="link-arrow" aria-hidden="true"></span></a>
           <a class="button secondary" href="mailto:dylan@system8.com.au?subject=Technical%20workshop%20enquiry">Book a workshop <span class="link-arrow" aria-hidden="true"></span></a>
-        </div>
         </div>
       </div>
       <aside class="brief" aria-label="Services">

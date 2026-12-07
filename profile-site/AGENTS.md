@@ -20,4 +20,4 @@ Keep the domains distinct. The portfolio is Dylan's concise, printable résumé 
 
 ## Portfolio portrait — 8 December 2026
 
-Use the portrait generated from Dylan's supplied reference photos for the portfolio opening background. Keep the subject visible on the right with readable text on the left. On narrow screens, place the portrait above the introduction and retain its focal point through CSS. Keep the services panel below the photograph on screen and preserve the compact, photo-free résumé print view. This change applies to the portfolio homepage; retain Signal Run as the separate System 8 homepage.
+Use the portrait generated from Dylan's supplied reference photos as the full-page background, behind the header and all portfolio content. Dylan explicitly corrected the bounded hero portrait and the standalone mobile photo: the image must remain a continuous page background on desktop and mobile while content scrolls over it. Keep the portrait visible, use translucent surfaces for text readability, and preserve the compact, photo-free résumé print view. This change applies to the portfolio homepage; retain Signal Run as the separate System 8 homepage.
