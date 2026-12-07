@@ -17,3 +17,7 @@ Netlify builds this directory and publishes dist/client. Preserve the recovered 
 ## Public homepages — 9 November 2026
 
 Keep the domains distinct. The portfolio is Dylan's concise, printable résumé with consulting and training enquiries. The main System 8 domain opens Signal Run and links to the public projects. Each homepage should have its own canonical URL and render its links and headline in the initial HTML. Preserve the network directory and keep it usable without playing.
+
+## Portfolio portrait — 8 December 2026
+
+Use the portrait generated from Dylan's supplied reference photos for the portfolio opening background. Keep the subject visible on the right with readable text on the left. On narrow screens, place the portrait above the introduction and retain its focal point through CSS. Keep the services panel below the photograph on screen and preserve the compact, photo-free résumé print view. This change applies to the portfolio homepage; retain Signal Run as the separate System 8 homepage.
