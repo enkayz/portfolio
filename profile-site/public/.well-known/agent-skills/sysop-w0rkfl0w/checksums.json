@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "skill": "sysop-w0rkfl0w",
+  "version": "1.0.0",
+  "files": {
+    "SKILL.md": "sha256:b3e5c1dff4005268e3e5e6bd008f21f406e6d04a440d02dfe61905c509cffd9d",
+    "assets/LICENSE.txt": "sha256:bb6b375d265ad93b4922b7f8947909f4e6b7e141bc9fa6cf90ee015a90098858",
+    "assets/env.example": "sha256:87009c3128f8a65cac8fffa57a5f27bc43965377b8d278194f91792ccaab028e",
+    "assets/tailscale-acl.hujson": "sha256:74697ac65e284f8a8e52a7f419b16731f7064de04b757856febc75422e661b3a",
+    "references/00-core-kernel.md": "sha256:5cc21612769c698da1d651a6de946ad4d2d872c3b76325b25d7454c2ef64993a",
+    "references/01-mind-scanner.md": "sha256:45d1f59b5b8c8768afaa1a6cddf77a390a66e363608adecc97b8b3e28e03a587",
+    "references/02-body-forge.md": "sha256:dee1048048e240b166ddb679a19feb1543421c6c1695463f6324257c81cfdf7f",
+    "references/03-soul-genesis.md": "sha256:63760ca391dda2e69813280d0ceab8fe12e5b715163f11b848615e5ab7b15bbc",
+    "references/04-daemon-fleet.md": "sha256:04b601ce82881b0d32715689b6c87bc3e1f3904cb12adbb7e8d96fd2f4176ace",
+    "references/05-system8-layer0.md": "sha256:392cf844684cbea604fd22a2bde95fe619d6004ed0f3e1d922c70c9f343711e6",
+    "references/06-latent-reasoning.md": "sha256:acb7d50c37cf30485a9c0c1bc96ce471bab53dd3f8cb667939ec62f4a2ea9940",
+    "references/07-tailscale-mesh.md": "sha256:510aed1ad63faa7d5a55cf0e2568bfc7d980a8357b6123eb2e5a2b67dd7729a6",
+    "scripts/mesh-registry.py": "sha256:5ef6ef09a1923f1dd91251d64183ec9f07104c9352ccc3cb8086c27905f5111f",
+    "scripts/sync-expansions.sh": "sha256:371d80d6273e6a0266ca6f4978a2e081e2964695edd3176cd154e8498a8cf8cc",
+    "scripts/sysop_runtime.py": "sha256:05bd0f2a1737e476d1adf6c732465e34eaa4578bc17cc721404fd2cfbc39ec18",
+    "scripts/ts-mesh-bootstrap.sh": "sha256:554f1ba0eca3af07600ea022216b91eaef56712e05585cab9c07d8aa3a40f4f2"
+  }
+}

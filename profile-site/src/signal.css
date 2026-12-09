@@ -28,7 +28,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px s
 .skip:focus { transform: none; }
 .site-head { min-height: 81px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
 .brand { display: inline-flex; align-items: center; gap: .55rem; font: 500 .96rem/1 var(--mono); letter-spacing: .13em; white-space: nowrap; }
-.site-head nav { display: flex; align-items: center; gap: clamp(1.05rem, 3.3vw, 3.2rem); font-size: .9rem; color: var(--muted); }
+.site-head nav { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(1.05rem, 3.3vw, 3.2rem); font-size: .9rem; color: var(--muted); }
 .site-head nav a:hover, .site-foot a:hover { color: var(--gold); }
 .nav-hire { border: 1px solid #52676a; padding: .56rem .82rem; color: var(--ink); white-space: nowrap; }
 .nav-hire span, .text-link span, .site-foot a span { color: var(--gold); }

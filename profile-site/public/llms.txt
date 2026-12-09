@@ -1,0 +1,32 @@
+# System 8 — Agent Skills and Operating References
+
+> SYSOP-00 / 1337 w0rkfl0w: intent analysis, scoped autonomous execution,
+> Layer 0 root-cause tracing and verified delivery.
+
+## Start here
+
+- [Skill overview](https://system8.com.au/skills/sysop-w0rkfl0w/): Workflow, installation and operational boundaries.
+- [Source repository](https://github.com/enkayz/portfolio/tree/main/profile-site/public/.well-known/skills/sysop-w0rkfl0w): Published skill source and runtime helpers.
+- [Master skill](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/SKILL.md): Agent Skills instructions and progressive-disclosure links.
+
+- [Repository source archive](https://system8.com.au/.well-known/agent-skills/sysop-w0rkfl0w-repository.tar.gz): Complete standalone repository with tests and publication tooling.
+
+## Discovery
+
+- [Agent Skills Discovery](https://system8.com.au/.well-known/agent-skills/index.json): Current discovery draft format with archive SHA-256 digest.
+- [Legacy discovery](https://system8.com.au/.well-known/skills/index.json): Compatibility index with per-skill file lists.
+- [Agent capability manifest](https://system8.com.au/.well-known/agents.txt): Public GET endpoints in the agents.txt Informational Internet-Draft format.
+- [Root manifest mirror](https://system8.com.au/agents.txt): Identical capability manifest at the root path.
+- [Checksums](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/checksums.json): Pinned integrity data for installed references.
+
+## References
+
+- [Core kernel](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/references/00-core-kernel.md): Scope, action and delivery.
+- [Mind scanner](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/references/01-mind-scanner.md): Intent and X/Y/Z routing.
+- [Body forge](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/references/02-body-forge.md): Implementation and verification.
+- [Soul genesis](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/references/03-soul-genesis.md): One useful next outcome.
+- [Daemon fleet](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/references/04-daemon-fleet.md): Parallel worker contracts.
+- [Layer 0](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/references/05-system8-layer0.md): Root cause, ownership and feedback.
+- [Latent reasoning](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/references/06-latent-reasoning.md): Supported cross-document synthesis.
+- [Tailscale mesh](https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/references/07-tailscale-mesh.md): Native and explicit-key SSH prerequisites.
+
