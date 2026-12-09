@@ -1,0 +1,45 @@
+// MERGE this template into an existing policy; never replace the tailnet policy blindly.
+// Provision these Unix service accounts before use. Tags are for service nodes.
+// Validate with the Tailscale policy editor/API before applying to a real tailnet.
+{
+  "tagOwners": {
+    "tag:sysop-hub": ["autogroup:admin"],
+    "tag:sysop-agent": ["autogroup:admin"]
+  },
+  "acls": [
+    {
+      "action": "accept",
+      "src": ["autogroup:admin", "tag:sysop-hub"],
+      "dst": ["tag:sysop-agent:22", "tag:sysop-hub:22"]
+    },
+    {
+      "action": "accept",
+      "src": ["tag:sysop-agent"],
+      "dst": ["tag:sysop-hub:22"]
+    }
+    // Optional ordinary OpenSSH: add a narrowly scoped TCP 2222 rule AFTER sshd
+    // and pinned host keys are configured. Keys do not authenticate Tailscale :22.
+    // Optional Mosh: allow UDP 60000-61000 only for the exact operator/target pair.
+  ],
+  "ssh": [
+    {
+      "action": "accept",
+      "src": ["tag:sysop-agent"],
+      "dst": ["tag:sysop-hub"],
+      "users": ["sysop-registry"]
+    },
+    {
+      "action": "accept",
+      "src": ["tag:sysop-hub"],
+      "dst": ["tag:sysop-agent"],
+      "users": ["sysop", "codex", "hermes"]
+    },
+    {
+      "action": "check",
+      "src": ["autogroup:admin"],
+      "dst": ["tag:sysop-hub", "tag:sysop-agent"],
+      "users": ["root", "sysop", "codex", "hermes", "sysop-registry"],
+      "checkPeriod": "12h"
+    }
+  ]
+}

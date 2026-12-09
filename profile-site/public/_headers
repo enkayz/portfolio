@@ -10,3 +10,59 @@
 
 /robots*.txt
   Content-Type: text/plain; charset=UTF-8
+
+/.well-known/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+
+/agents.txt
+  Content-Type: text/plain; charset=UTF-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+
+/llms.txt
+  Content-Type: text/plain; charset=UTF-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+
+/.well-known/agents.txt
+  Content-Type: text/plain; charset=UTF-8
+
+/.well-known/agent-skills/index.json
+  Content-Type: application/json; charset=UTF-8
+
+/.well-known/skills/index.json
+  Content-Type: application/json; charset=UTF-8
+
+/.well-known/agent-skills/sysop-w0rkfl0w.tar.gz
+  Content-Type: application/gzip
+
+/.well-known/agent-skills/sysop-w0rkfl0w/SKILL.md
+  Content-Type: text/markdown; charset=UTF-8
+
+/.well-known/skills/sysop-w0rkfl0w/SKILL.md
+  Content-Type: text/markdown; charset=UTF-8
+
+/.well-known/agent-skills/sysop-w0rkfl0w/references/*
+  Content-Type: text/markdown; charset=UTF-8
+
+/.well-known/skills/sysop-w0rkfl0w/references/*
+  Content-Type: text/markdown; charset=UTF-8
+
+/.well-known/agent-skills/sysop-w0rkfl0w/scripts/*
+  Content-Type: text/plain; charset=UTF-8
+
+/.well-known/skills/sysop-w0rkfl0w/scripts/*
+  Content-Type: text/plain; charset=UTF-8
+
+/.well-known/agent-skills/sysop-w0rkfl0w/assets/*
+  Content-Type: text/plain; charset=UTF-8
+
+/.well-known/skills/sysop-w0rkfl0w/assets/*
+  Content-Type: text/plain; charset=UTF-8
+
+/.well-known/agent-skills/sysop-w0rkfl0w-repository.tar.gz
+  Content-Type: application/gzip
+
+/.well-known/agent-skills/sysop-w0rkfl0w-repository.tar.gz.sha256
+  Content-Type: text/plain; charset=UTF-8

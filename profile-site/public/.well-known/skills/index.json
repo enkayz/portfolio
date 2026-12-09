@@ -1,0 +1,27 @@
+{
+  "skills": [
+    {
+      "name": "sysop-w0rkfl0w",
+      "description": "Execute authorised System 8 work end to end using SYSOP-00 intent analysis, Mind/Soul/Body orchestration, Layer 0 root-cause tracing, parallel investigation, verified delivery, pinned remote references and opt-in Tailscale SSH tooling. Use for sysop mode, complex debugging, remote fleet preparation, multi-domain implementation, or sparse continuation prompts such as next, hmm and ... within an established task.",
+      "files": [
+        "SKILL.md",
+        "assets/LICENSE.txt",
+        "assets/env.example",
+        "assets/tailscale-acl.hujson",
+        "checksums.json",
+        "references/00-core-kernel.md",
+        "references/01-mind-scanner.md",
+        "references/02-body-forge.md",
+        "references/03-soul-genesis.md",
+        "references/04-daemon-fleet.md",
+        "references/05-system8-layer0.md",
+        "references/06-latent-reasoning.md",
+        "references/07-tailscale-mesh.md",
+        "scripts/mesh-registry.py",
+        "scripts/sync-expansions.sh",
+        "scripts/sysop_runtime.py",
+        "scripts/ts-mesh-bootstrap.sh"
+      ]
+    }
+  ]
+}

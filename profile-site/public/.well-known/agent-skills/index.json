@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "sysop-w0rkfl0w",
+      "type": "archive",
+      "description": "Execute authorised System 8 work end to end using SYSOP-00 intent analysis, Mind/Soul/Body orchestration, Layer 0 root-cause tracing, parallel investigation, verified delivery, pinned remote references and opt-in Tailscale SSH tooling. Use for sysop mode, complex debugging, remote fleet preparation, multi-domain implementation, or sparse continuation prompts such as next, hmm and ... within an established task.",
+      "url": "/.well-known/agent-skills/sysop-w0rkfl0w.tar.gz",
+      "digest": "sha256:9d714eb789cfc48f07a0f2afeba96e2870bb85177472f05177bf0d319e1b9a6c"
+    }
+  ]
+}

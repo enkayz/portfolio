@@ -1,0 +1,71 @@
+# System 8 agent capability manifest
+# Format: draft-car-agents-txt-wellknown-00 (Informational Internet-Draft)
+# Canonical: https://system8.com.au/.well-known/agents.txt
+# Mirror: https://system8.com.au/agents.txt
+# This declaration permits public reads. It grants no machine or account access.
+
+Spec-Version: 1.0
+Generated-At: 2026-12-09T00:00:00Z
+Declaration-Type: platform
+Site-Name: System 8
+Site-URL: https://system8.com.au
+Site-Description: Systems, voice and sound; public agent skills and operating references.
+
+Capability: skill-discovery
+  Endpoint: https://system8.com.au/.well-known/agent-skills/index.json
+  Protocol: REST
+  Method: GET
+  Auth: none
+  Description: Agent Skills Discovery draft v0.2 index with checked archive digests.
+
+Capability: legacy-skill-discovery
+  Endpoint: https://system8.com.au/.well-known/skills/index.json
+  Protocol: REST
+  Method: GET
+  Auth: none
+  Description: Legacy name-description-files discovery index.
+
+Capability: sysop-w0rkfl0w-skill
+  Endpoint: https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/SKILL.md
+  Protocol: REST
+  Method: GET
+  Auth: none
+  Description: SYSOP-00 Mind/Soul/Body workflow and Layer 0 root-cause tracing.
+
+Capability: sysop-reference-integrity
+  Endpoint: https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/checksums.json
+  Protocol: REST
+  Method: GET
+  Auth: none
+  Description: SHA-256 checksums for the skill and its progressive-disclosure modules.
+
+Capability: sysop-expansion-sync-source
+  Endpoint: https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/scripts/sync-expansions.sh
+  Protocol: REST
+  Method: GET
+  Auth: none
+  Description: Downloadable source for pinned reference synchronisation; no automatic execution.
+
+Capability: tailscale-mesh-bootstrap-source
+  Endpoint: https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/scripts/ts-mesh-bootstrap.sh
+  Protocol: REST
+  Method: GET
+  Auth: none
+  Description: Downloadable opt-in bootstrap source; runtime credentials and host approval are separate.
+
+Capability: tailscale-policy-template
+  Endpoint: https://system8.com.au/.well-known/skills/sysop-w0rkfl0w/assets/tailscale-acl.hujson
+  Protocol: REST
+  Method: GET
+  Auth: none
+  Description: Reviewable tag-scoped policy template; merge deliberately into the existing policy.
+
+Allow: /.well-known/agents.txt
+Allow: /agents.txt
+Allow: /llms.txt
+Allow: /.well-known/agent-skills/*
+Allow: /.well-known/skills/*
+Allow: /skills/sysop-w0rkfl0w/*
+
+Agent: *
+
