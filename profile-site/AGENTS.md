@@ -21,3 +21,7 @@ Keep the domains distinct. The portfolio is Dylan's concise, printable résumé 
 ## Portfolio portrait — 8 December 2026
 
 Use the portrait generated from Dylan's supplied reference photos as the full-page background, behind the header and all portfolio content. Dylan explicitly corrected the bounded hero portrait and the standalone mobile photo: the image must remain a continuous page background on desktop and mobile while content scrolls over it. Keep the portrait visible, use translucent surfaces for text readability, and preserve the compact, photo-free résumé print view. This change applies to the portfolio homepage; retain Signal Run as the separate System 8 homepage.
+
+## VoIP News editorial direction — 24 December 2026
+
+Write for the engineer who would forward a good debugging story to a mate. Pick one incident from an original report or a verified local test. Follow the interesting detail through the system until the reader can see its consequence. Attribute the run, keep exact field values when they matter, and give an opinion the reader can test. Reserve first-person war stories for the person who did the work. In a daily shortlist, give the strongest item room to breathe and keep the others short.
