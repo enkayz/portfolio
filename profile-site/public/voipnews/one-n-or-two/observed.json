@@ -1,0 +1,39 @@
+{
+  "room": "voipnews-inbox-my115uw4",
+  "server": "LiveKit Cloud",
+  "sdk": "1.4.0",
+  "transport": "hosted WebRTC",
+  "fixture": "two.wav",
+  "audio_input_hz": 8000,
+  "first_nonquiet_frame_peak": 791,
+  "results": [
+    {
+      "case": "trusted-transcript",
+      "intended": "Anna",
+      "transcript": "Ana",
+      "received_key": null,
+      "stored_recipient": "Ana"
+    },
+    {
+      "case": "two-ns",
+      "intended": "Anna",
+      "transcript": "Ana",
+      "received_key": "2",
+      "stored_recipient": "Anna"
+    },
+    {
+      "case": "unknown-key",
+      "intended": "Anna",
+      "transcript": "Ana",
+      "received_key": "9",
+      "stored_recipient": null
+    },
+    {
+      "case": "other-valid-key",
+      "intended": "Anna",
+      "transcript": "Ana",
+      "received_key": "1",
+      "stored_recipient": "Ana"
+    }
+  ]
+}
