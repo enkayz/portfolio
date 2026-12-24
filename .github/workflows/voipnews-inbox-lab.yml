@@ -1,0 +1,33 @@
+name: VoIP News live inbox test
+on:
+  push:
+    branches: [voipnews/live-inbox-20261224]
+    paths: ['labs/voipnews/inbox/**', '.github/workflows/voipnews-inbox-lab.yml']
+permissions:
+  contents: read
+jobs:
+  live-room:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned LiveKit server and SDK
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/server.tgz" https://github.com/livekit/livekit/releases/download/v1.14.1/livekit_1.14.1_linux_amd64.tar.gz
+          echo "29343c0fec9fd0ef87e68fd339eb7aae4b8c9c22217db7b5695bb0290f91eb54  $RUNNER_TEMP/server.tgz" | sha256sum -c
+          tar -xzf "$RUNNER_TEMP/server.tgz" -C "$RUNNER_TEMP" livekit-server
+          python3 -m venv "$RUNNER_TEMP/rtc-env"
+          "$RUNNER_TEMP/rtc-env/bin/pip" install --quiet livekit==1.4.0 livekit-api==2.1.0
+      - name: Fetch the Jackson digit two fixture (FSDD, CC BY-SA 4.0)
+        working-directory: labs/voipnews/inbox
+        run: |
+          curl -fsSLo two.wav https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/26eb9aaf76e81b692f806f9140c2d2777410d7a1/recordings/2_jackson_0.wav
+          echo "214bac0c813b584410e3cb8cace2673d256b3fd735810bd516b2bfd0c2298620  two.wav" | sha256sum -c
+      - name: Observe remote audio, data and keypad events and query each committed inbox
+        working-directory: labs/voipnews/inbox
+        run: |
+          set -euo pipefail
+          timeout 100 "$RUNNER_TEMP/rtc-env/bin/python" run.py --server "$RUNNER_TEMP/livekit-server" | tee "$RUNNER_TEMP/results.json"
